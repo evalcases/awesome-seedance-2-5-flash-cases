@@ -5,7 +5,7 @@
 The best real-world Seedance 2.5 Flash outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** ByteDance Seed  
-**Released:** 2026-11-12  
+**Released:** 2026-11-11  
 **On EvalCases:** https://www.evalcases.com/models/seedance-2-5-flash
 
 ## Cases (1)
