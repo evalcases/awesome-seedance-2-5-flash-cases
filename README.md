@@ -12,7 +12,7 @@ The best real-world Seedance 2.5 Flash outputs people posted, picked by [EvalCas
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kashiko-aiart-seedance-2-5-flash-laser-baseball"><img src="assets/thumbs/kashiko-aiart-seedance-2-5-flash-laser-baseball.jpg" width="200" alt="Seedance 2.5 Flash Laser-Beam Baseball"></a><br><a href="cases/kashiko-aiart-seedance-2-5-flash-laser-baseball.md">Seedance 2.5 Flash Laser-Beam Baseball</a> · 👍 150</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kashiko-aiart-seedance-2-5-flash-laser-baseball"><img src="assets/thumbs/kashiko-aiart-seedance-2-5-flash-laser-baseball.jpg" width="200" alt="Seedance 2.5 Flash Laser-Beam Baseball"></a><br><a href="cases/kashiko-aiart-seedance-2-5-flash-laser-baseball.md">Seedance 2.5 Flash Laser-Beam Baseball</a> · 👍 151</td>
 </tr>
 </table>
 
