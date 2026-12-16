@@ -9,7 +9,7 @@ A first-person POV video on a night street: four young women in different outfit
 | Model | [Seedance 2.5 Flash](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@johnAGI168](https://x.com/johnAGI168) |
-| Original post | 5.3k views · 55 likes · 7 reposts · 35 bookmarks · 4 replies (as of 2026-12-15) |
+| Original post | 5.9k views · 55 likes · 8 reposts · 39 bookmarks · 5 replies (as of 2026-12-16) |
 
 ## Prompt
 
