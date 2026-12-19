@@ -9,7 +9,7 @@ Kashiko_AIart generated a baseball short in CapCut Video Studio with Seedance 2.
 | Model | [Seedance 2.5 Flash](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Kashiko_AIart](https://x.com/Kashiko_AIart) |
-| Original post | 4k views · 151 likes · 18 reposts · 12 bookmarks · 13 replies (as of 2026-12-18) |
+| Original post | 4k views · 152 likes · 18 reposts · 12 bookmarks · 13 replies (as of 2026-12-19) |
 
 ## Output
 
