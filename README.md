@@ -8,12 +8,18 @@ The best real-world Seedance 2.5 Flash outputs people posted, picked by [EvalCas
 **Released:** 2026-11-12  
 **On EvalCases:** https://www.evalcases.com/models/seedance-2-5-flash
 
+## Featured with Full Prompts
+
+Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on any page below:
+
+- **[Full prompt included] First-person night street clip of four women, each getting a playful close-up** — Seedance 2.5 Flash · video-daily-comedy · [View & copy prompt](https://www.evalcases.com/cases/pov-choosing-among-four-women-at-night)
+
 ## Cases (2)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kashiko-aiart-seedance-2-5-flash-laser-baseball"><img src="assets/thumbs/kashiko-aiart-seedance-2-5-flash-laser-baseball.jpg" width="200" alt="Seedance 2.5 Flash Laser-Beam Baseball"></a><br><a href="cases/kashiko-aiart-seedance-2-5-flash-laser-baseball.md">Seedance 2.5 Flash Laser-Beam Baseball</a> · 👍 152</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pov-choosing-among-four-women-at-night"><img src="assets/thumbs/pov-choosing-among-four-women-at-night.jpg" width="200" alt="First-person night street clip of four women, each getting a playful close-up"></a><br><a href="cases/pov-choosing-among-four-women-at-night.md">First-person night street clip of four women, each getting a playful close-up</a> · 👍 57</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pov-choosing-among-four-women-at-night"><img src="assets/thumbs/pov-choosing-among-four-women-at-night.jpg" width="200" alt="First-person night street clip of four women, each getting a playful close-up"></a><br><a href="cases/pov-choosing-among-four-women-at-night.md">First-person night street clip of four women, each getting a playful close-up</a> · 👍 57<br><small>Full prompt included</small></td>
 </tr>
 </table>
 
